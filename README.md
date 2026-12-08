@@ -24,9 +24,9 @@ SQL
 
 Formação e certificações
 
-Análise e Desenvolvimento de Sistemas — UNINTER (em andamento)
+Análise e Desenvolvimento de Sistemas UNINTER (em andamento)
 
-Introduction to Cybersecurity — Cisco Networking Academy
+Introduction to Cybersecurity Cisco Networking Academy
 
 LGPD Fundação Bradesco
 
